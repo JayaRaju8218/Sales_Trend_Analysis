@@ -1,4 +1,4 @@
-# Sales Trend Analysis (Task 6)
+# Sales Trend Analysis 
 
 This project shows how to analyze monthly **sales trends** using **MySQL**.
 
